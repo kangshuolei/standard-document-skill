@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 分发包（不入仓库，作为 Release artifact 单独发布）
+*.zip
+
+# 临时测试文档
+/tmp_*.docx
+test_*.docx

@@ -1,0 +1,4 @@
+interface:
+  display_name: "规范文档"
+  short_description: "Create Word documents following Chinese formatting standards"
+  default_prompt: "Use $skill-standard-document to create or format a Word document that follows the Chinese formatting standard."
